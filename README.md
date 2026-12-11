@@ -1,5 +1,10 @@
 # Rideau Canal Real-Time Monitoring System
 
+## Student Information
+- **Name:** Nada Boutou
+- **Student ID:** 041174001
+- **Course:** CST8916 - Fall 2026
+
 ## Project Overview
 
 The Rideau Canal Real-Time Monitoring System is an IoT-based monitoring prototype that simulates environmental sensors at three locations along the Rideau Canal Skateway:
