@@ -200,6 +200,54 @@ The dashboard connects to Cosmos DB using application settings configured in Azu
 
 ## Screenshots
 
+### 1. Azure IoT Hub
+
+**Registered sensor devices**
+
+![IoT Hub Devices](screenshots/01-iot-hub-devices.png)
+
+**Incoming telemetry metrics**
+
+![IoT Hub Metrics](screenshots/02-iot-hub-metrics.png)
+
+### 2. Azure Stream Analytics
+
+**Stream Analytics aggregation query**
+
+![Stream Analytics Query](screenshots/03-stream-analytics-query.png)
+
+**Running Stream Analytics job**
+
+![Stream Analytics Running](screenshots/04-stream-analytics-running.png)
+
+### 3. Data Storage
+
+**Aggregated data in Azure Cosmos DB**
+
+![Cosmos DB Data](screenshots/05-cosmos-db-data.png)
+
+**Historical JSON files in Azure Blob Storage**
+
+![Blob Storage Files](screenshots/06-blob-storage-files.png)
+![Blob Storage Files 2](screenshots/06-blob-storage-files2.png)
+
+### 4. Web Dashboard
+
+**Dashboard running locally**
+
+![Local Dashboard](screenshots/09-dashboard-local.png)
+![Local Dashboard 2](screenshots/10-dashboard-local.png)
+
+**Dashboard deployed on Azure App Service**
+
+![Azure Dashboard](screenshots/07-dashboard-azure.png)
+![Azure Dashboard 2](screenshots/08-dashboard-azure.png)
+
+### 5. GitHub Repositories
+
+**Project repositories**
+
+![GitHub Repositories](screenshots/11-github-repositories.png)
 
 
 ## AI Tools Disclosure
