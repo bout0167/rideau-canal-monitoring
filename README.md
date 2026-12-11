@@ -252,7 +252,7 @@ The dashboard connects to Cosmos DB using application settings configured in Azu
 
 ## AI Tools Disclosure
 
-
+ChatGPT was used throughout the project for technical guidance, troubleshooting, code generation assistance, Azure configuration support, and documentation. All generated suggestions and code were reviewed, adapted, tested, and validated by me.
 
 ## Project Purpose
 
