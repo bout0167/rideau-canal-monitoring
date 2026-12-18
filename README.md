@@ -2,7 +2,6 @@
 
 ## Student Information
 - **Name:** Nada Boutou
-- **Student ID:** 041174001
 - **Course:** CST8916 - Fall 2026
 
 ## Project Overview
