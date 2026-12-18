@@ -22,6 +22,3 @@
 ## Live Dashboard URL:
 [https://rideau-canal-dashboard-nada-gnfjfxa7c7dhcaaj.swedencentral-01.azurewebsites.net/](https://rideau-canal-dashboard-nada-gnfjfxa7c7dhcaaj.swedencentral-01.azurewebsites.net/)
 
-## Demo
-
-- **Video Demo:** [https://youtu.be/YE9552tdYiU](https://youtu.be/YE9552tdYiU)
